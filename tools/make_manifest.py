@@ -1,6 +1,6 @@
 """files/ 폴더를 읽어 manifest.json을 다시 만든다. GitHub Actions가 자동 실행.
 
-버전: 커밋 메시지가 'v22.00 ...'처럼 시작하면 그 버전, 아니면 끝자리 +1 (21.03 -> 21.04).
+버전: 커밋 메시지가 'v22.00 ...' 또는 '22.00 ...'처럼 시작하면 그 버전, 아니면 끝자리 +1 (21.03 -> 21.04).
 files/에 없고 url이 있는 항목(Release에 올린 큰 파일)은 그대로 유지한다.
 """
 import fnmatch, hashlib, json, os, re, sys
@@ -19,13 +19,14 @@ for f in FILES.rglob("*"):
     if f.is_file() and not any(fnmatch.fnmatchcase(rel, p) for p in ignore):
         entries[rel] = {"path": rel, "sha256": hashlib.sha256(f.read_bytes()).hexdigest()}
 for e in old["files"]:
-    if e.get("url") and e["path"] not in entries:
+    # 예전 추출기가 저장소 폴더째로 뽑은 잘못된 경로(files/..., .git/..., _release/...)는 버림
+    if e.get("url") and e["path"] not in entries and not re.match(r"(files|\.git|_release)/", e["path"]):
         entries[e["path"]] = e
 if not entries:
     sys.exit("files/ 가 비어 있어 중단")
 
 before = {e["path"]: e for e in old["files"]}
-m = re.match(r"v(\d+(?:\.\d+)+)(?!\S)", os.environ.get("COMMIT_MSG", ""))
+m = re.match(r"v?(\d+(?:\.\d+)+)(?!\S)", os.environ.get("COMMIT_MSG", ""))
 if entries == before and not (m and m[1] != old["version"]):
     print("변경 없음"); sys.exit()
 
