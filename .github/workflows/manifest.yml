@@ -17,7 +17,7 @@ jobs:
           ref: main
       - name: manifest.json 생성
         env:
-          COMMIT_MSG: ${{ github.event.head_commit.message }}
+          COMMIT_MSGS: ${{ toJSON(github.event.commits.*.message) }}
         run: python3 tools/make_manifest.py
       - name: 바뀌었으면 커밋
         run: |
