@@ -154,6 +154,14 @@
       "sha256": "f84441db97994b68b21104d47a712101d2359e2dbd77fb9bbe5be41ce0a074bd"
     },
     {
+      "path": "Mods/Towns of Day and Night/EraPlugins/Graphics_TimeZonesSwitching.era",
+      "sha256": "33932e567cdd00106091cce3119778ac140ebbc7ba3d7a05a18f290748f441a7"
+    },
+    {
+      "path": "Mods/Towns of Day and Night/data/todan_3d_backgrounds.pac",
+      "sha256": "a2d4d1d45fa1889beac2b5718840a34952b5fb6ad54dfd453abb0e9bc3255ee1"
+    },
+    {
       "path": "Mods/list.txt",
       "sha256": "96928ffe9c9dd5042ddc128c6f50b567b0e66757c88aada29ce685e3a281c299"
     },
