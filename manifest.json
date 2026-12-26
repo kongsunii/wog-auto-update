@@ -2,457 +2,176 @@
   "version": "21.04",
   "files": [
     {
-      "path": ".git/COMMIT_EDITMSG",
-      "sha256": "d9cd8155764c3543f10fad8a480d743137466f8d55213c8eaefcd12f06d43a80"
-    },
-    {
-      "path": ".git/FETCH_HEAD",
-      "sha256": "779d16cd6470358cbacb699bbf09f70f027f9a4242604ceeaea6551c6b0cba4c"
-    },
-    {
-      "path": ".git/HEAD",
-      "sha256": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80"
-    },
-    {
-      "path": ".git/config",
-      "sha256": "6afb775e03f2d6d3077216ce50c3fc4abcc9d8734e9d40db2a12bbc45aaad69e"
-    },
-    {
-      "path": ".git/description",
-      "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
-    },
-    {
-      "path": ".git/hooks/applypatch-msg.sample",
-      "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
-    },
-    {
-      "path": ".git/hooks/commit-msg.sample",
-      "sha256": "efc1401b0e99d1ff51494d154d98b46c1e99059bcd8bf9f73cecde19fd3eb23b"
-    },
-    {
-      "path": ".git/hooks/fsmonitor-watchman.sample",
-      "sha256": "9159720099ad5595b8e66645cbfd47763c1e920f46e0b50ae75e642bbec57ef0"
-    },
-    {
-      "path": ".git/hooks/post-update.sample",
-      "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
-    },
-    {
-      "path": ".git/hooks/pre-applypatch.sample",
-      "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
-    },
-    {
-      "path": ".git/hooks/pre-commit.sample",
-      "sha256": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b"
-    },
-    {
-      "path": ".git/hooks/pre-merge-commit.sample",
-      "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
-    },
-    {
-      "path": ".git/hooks/pre-push.sample",
-      "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
-    },
-    {
-      "path": ".git/hooks/pre-rebase.sample",
-      "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
-    },
-    {
-      "path": ".git/hooks/pre-receive.sample",
-      "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
-    },
-    {
-      "path": ".git/hooks/prepare-commit-msg.sample",
-      "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
-    },
-    {
-      "path": ".git/hooks/push-to-checkout.sample",
-      "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
-    },
-    {
-      "path": ".git/hooks/sendemail-validate.sample",
-      "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92"
-    },
-    {
-      "path": ".git/hooks/update.sample",
-      "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
-    },
-    {
-      "path": ".git/index",
-      "sha256": "f17e1f2a5bb626355d378e45447bbadf08fb74bc2ce4561ddcdf7dbccd4763db"
-    },
-    {
-      "path": ".git/info/exclude",
-      "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
-    },
-    {
-      "path": ".git/logs/HEAD",
-      "sha256": "e2d750964486f0678053f7ebf3ed575d5aea098508d77eed40ef11ceb9ce4de0"
-    },
-    {
-      "path": ".git/logs/refs/heads/main",
-      "sha256": "e2d750964486f0678053f7ebf3ed575d5aea098508d77eed40ef11ceb9ce4de0"
-    },
-    {
-      "path": ".git/logs/refs/remotes/origin/HEAD",
-      "sha256": "b63b15849918ecc76c43a601a961c89fe58e146df4a04373193f299bcadfc297"
-    },
-    {
-      "path": ".git/logs/refs/remotes/origin/main",
-      "sha256": "0528284e9267fc5a17b0cf302595400d3407b2e5f046f4e2b0da4341a81de7c1"
-    },
-    {
-      "path": ".git/objects/04/6e0d2219242d0ef60372744e90b38bafc91ab1",
-      "sha256": "09f0f40fa3053c0ceaab2349bb362547ed12e45c58d9f4fe282d4937592c5401"
-    },
-    {
-      "path": ".git/objects/16/27f38cb3c67049cab2ccbeb01ad330a5382860",
-      "sha256": "33cf64693272563140f469799c383b1faa06694876138592c7e35f885b6b39ad"
-    },
-    {
-      "path": ".git/objects/16/38388c9c19484adf058d67a432459bb0931f56",
-      "sha256": "934ae5918e1cb92752ce6c3068f8944b1988c5c144b5edda8669bccb97ea3a59"
-    },
-    {
-      "path": ".git/objects/21/6d3afa3cabacc84faf336167260b19b14394ee",
-      "sha256": "aa6844e0745b8e8da9e4a0e5f2a6a39a6522203aac1e01b48dfae793acccdf07"
-    },
-    {
-      "path": ".git/objects/21/e03c3b40e0572e4db1c10c8487a364bde88053",
-      "sha256": "b4dbb27a2538aa386de26a612e5d12869758862d9ed294306ca7c5454561fa8c"
-    },
-    {
-      "path": ".git/objects/3c/52c4a4ae699bbbe468d3c03aed955ed6802b5b",
-      "sha256": "a18b28a11577d0897697b3172cc406b506877cd7b2bcd7935b2cf2c3b3700015"
-    },
-    {
-      "path": ".git/objects/41/800e82f402629647ef7c61fa4a08d47bd45a5b",
-      "sha256": "e7beb8799513410208b1b9ab85b689c7e762957ee77b18b8835d4727410fb8db"
-    },
-    {
-      "path": ".git/objects/41/dab4a4920f256711a0057a7a4149fce48266cb",
-      "sha256": "7ae7a6efbcce71c95ac8a64d60627772bb7a30499188635b2b1852f8b2927c77"
-    },
-    {
-      "path": ".git/objects/4b/7fb26992ada355fddd5b0c6ba9506c1516a663",
-      "sha256": "caefc97a531920c93359d8687ff5126c9fdb90912a9c783d5cb49ed9fb44805b"
-    },
-    {
-      "path": ".git/objects/55/70cc6cb4b2e67ff0b6b1eda1c963908c5a67fb",
-      "sha256": "9c853b9a9dea3f55c711e502419fa88e08d7be577c3398366aa9dd4878950801"
-    },
-    {
-      "path": ".git/objects/5c/76a0660782518f934abcac3ad6b89d6617ed79",
-      "sha256": "1a39f4f0bfdf5046789902f9822da7ad8d5f19f64f4b83a807b52dbcab1edaab"
-    },
-    {
-      "path": ".git/objects/5d/760f815b0ca4f8feff155b9ffb0a077c42cce3",
-      "sha256": "d2f1037011c150d3faaa59e83eb8bbd31db837a94c232e72cbcf50f332efffe7"
-    },
-    {
-      "path": ".git/objects/6a/bf2070b2504fecb0232e1fe772c4ceecc84b49",
-      "sha256": "49451a8cc4b451187177836180257c951766267be88aab7d2cd58ee70b5b3ee6"
-    },
-    {
-      "path": ".git/objects/6d/9349f5460c378388fb158ec23371ed54e5d528",
-      "sha256": "e3fa29c0228fbe109ab4f2dec197b14d93ea21b884c29896f6472b330280958f"
-    },
-    {
-      "path": ".git/objects/96/9107de51f51652b58895301f470d03933e56bf",
-      "sha256": "bcf947e02e8f71ae04f121c22dc1507f713af30f15eeb34f2bd88797f2f86869"
-    },
-    {
-      "path": ".git/objects/a9/30b96d22414108920cfccf77f93d34501b60c4",
-      "sha256": "db986eecf9784bb810a74074573f9ab631207605d2dca8f28a7a06f81cdeac5b"
-    },
-    {
-      "path": ".git/objects/b5/45b8ca71643283b0f35097d19f8d8fe511876a",
-      "sha256": "7a3a8199e94eae5058967d3fd424e450006b033089f4b98c49debf70a283f0e3"
-    },
-    {
-      "path": ".git/objects/c5/7ed29835a47663d414116ac3f92df85624120b",
-      "sha256": "8c7b83773fcdf68e020faeec95cde57adb537300c3b58a20a840ec3749d874cd"
-    },
-    {
-      "path": ".git/objects/ca/d258d7f37b69cc2c7c1b08245107202ce8f338",
-      "sha256": "0f1681a6119ddf96ee9e99c24a8b8af90d0393e45e0a4733da7b926df46e293d"
-    },
-    {
-      "path": ".git/objects/df/a396c7c4755c1f938714834d283adb0a72922a",
-      "sha256": "5092f27168288b9b255272984757fd0ba308f52158adc347249640a6f86c3b17"
-    },
-    {
-      "path": ".git/objects/e3/50993615554458d087186df929b86bd2615e98",
-      "sha256": "eab9d6b7ccd00889c451a5b5a051238db8de9c465bddf7761aa609e405de75e0"
-    },
-    {
-      "path": ".git/objects/f0/17386461a74a04ebb25af75ac67d1a1a93d164",
-      "sha256": "cbc6e9bd0361466324b4badadb13ef6222a533fda5a47552b239725af7d227ab"
-    },
-    {
-      "path": ".git/objects/f3/fdc202a722f555e4b0f6d6282d70ba39078b04",
-      "sha256": "9a1fbb8794af33990f908d96b7dd95842a293a03ea506bfa772960825ace937b"
-    },
-    {
-      "path": ".git/objects/f9/191645eded4608c8e90fb83d740538162f2dfb",
-      "sha256": "a1f16fd3ca3be7b2757dba27f515b8b7271a03ae97b4a030ee96d8416b0c245e"
-    },
-    {
-      "path": ".git/objects/pack/pack-98413f555a93425bbfe46ca45fbe4b0663d96c5c.idx",
-      "sha256": "2615970c1ae16497955d85c149f6233c3f938fddb185f654b6067e486aae06a6"
-    },
-    {
-      "path": ".git/objects/pack/pack-98413f555a93425bbfe46ca45fbe4b0663d96c5c.pack",
-      "sha256": "65b36f8dbe4003b3e449cdc1a5542684581ddd5578c2ee2e0f6e223228d8aefa"
-    },
-    {
-      "path": ".git/objects/pack/pack-98413f555a93425bbfe46ca45fbe4b0663d96c5c.rev",
-      "sha256": "6d6ae0ad400e6a9be00c2ec9f864e318abf8cf7e846ac1f81945f89fe5fa9d41"
-    },
-    {
-      "path": ".git/packed-refs",
-      "sha256": "f872891be48f8f9720a92cf0c27d5b7ff6d2fee30d69249a14968e2b1e0ff8ac"
-    },
-    {
-      "path": ".git/refs/heads/main",
-      "sha256": "ba82a385ef3995cfea135300b41a23767e67b1712f94e08744652cbce7192c5c"
-    },
-    {
-      "path": ".git/refs/remotes/origin/HEAD",
-      "sha256": "2bb6a24aa0fc6c484100f5d51a29bbad841cd2c755f5d93faa204e5dbb4eb2b4"
-    },
-    {
-      "path": ".git/refs/remotes/origin/main",
-      "sha256": "ba82a385ef3995cfea135300b41a23767e67b1712f94e08744652cbce7192c5c"
-    },
-    {
-      "path": "README.md",
-      "sha256": "adc92f1a667598725503a25622d1fb5b6bee22206bfa683787eccb7459c85934"
-    },
-    {
-      "path": "files/BINKW32.DLL",
+      "path": "BINKW32.DLL",
       "sha256": "6d6e78e19ec06e4faf426aee911da204daaab00bdc701ed30f0e52b4dae9bc3f"
     },
     {
-      "path": "files/Credit.txt",
+      "path": "Credit.txt",
       "sha256": "0f9eb129dc01d4ab752d4ded1f42c1031dae62f763a076ef2ced2642f6b0d041"
     },
     {
-      "path": "files/Mods/Advanced Classes Mod/Data/Advanced Class Mod.pac",
+      "path": "Mods/Advanced Classes Mod/Data/Advanced Class Mod.pac",
       "sha256": "a2de8602bf4272210932ed9d36728ca04f642d253bf22c194f746e3016246cb8"
     },
     {
-      "path": "files/Mods/Advanced Classes Mod/Data/s/Advanced Classes Skills.erm",
-      "sha256": "9d777ae60f08c7bdfa047add40c1c79d3acba616781202e34856f51dce288e85"
+      "path": "Mods/Advanced Classes Mod/Data/s/Advanced Classes Skills.erm",
+      "sha256": "50cf603bf9effde4a257af7782cf83a2f8c5223555c0f0b4a28f36e825c6306d"
     },
     {
-      "path": "files/Mods/Advanced Classes Mod/Data/s/Advanced Classes Skills.ert",
+      "path": "Mods/Advanced Classes Mod/Data/s/Advanced Classes Skills.ert",
       "sha256": "bba7a018a4dae34593979f6afd6a6784a2ed9ca03f0603656bad153e3a29efa2"
     },
     {
-      "path": "files/Mods/Advanced Classes Mod/EraPlugins/6th_slot.dll",
+      "path": "Mods/Advanced Classes Mod/EraPlugins/6th_slot.dll",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "files/Mods/Advanced Classes Mod/EraPlugins/7th_slot_layout.dll",
+      "path": "Mods/Advanced Classes Mod/EraPlugins/7th_slot_layout.dll",
       "sha256": "41eb32dd69a7d30ca384ed694392c470e44e996ac0ab4a8d63880eaba0fb2453"
     },
     {
-      "path": "files/Mods/Game Enhancement Mod/data/s/gem_compound_artifact_hints.erm",
+      "path": "Mods/Game Enhancement Mod/data/s/gem_compound_artifact_hints.erm",
       "sha256": "a8d9af733fe28fe5b8b67fcc7bfae99e1912019af702bd0c9e0ab37fecf6e635"
     },
     {
-      "path": "files/Mods/Game Enhancement Mod/data/s/gem_fixes.erm",
+      "path": "Mods/Game Enhancement Mod/data/s/gem_fixes.erm",
       "sha256": "d7f4d741e3ebbbf84015f0736e545d7bf79ed0cb072f2134290f0dd159a647d6"
     },
     {
-      "path": "files/Mods/More Battlefields/Data/s/more battlefields.erm",
-      "sha256": "f1435ccd10d2ff49dee506df78c5b713864d94f3e48b3398f0b032dbe8da5eeb"
-    },
-    {
-      "path": "files/Mods/More Battlefields/Morns Labetha.ico",
-      "sha256": "6d279867490f156f06f5773be37cbabc1d0f98f62c2773aa2488eb0a1f8629b2"
-    },
-    {
-      "path": "files/Mods/More Battlefields/Screens/360dc63761ac713f5c26dc891f6f4f3c.jpg",
-      "sha256": "63296eafa0c2cbdb14b316b395658535261dbf37cb67875d9b21f30fbb767f89"
-    },
-    {
-      "path": "files/Mods/More Battlefields/Screens/47f516b9317cece7530a2780dd70dc31.jpg",
-      "sha256": "5112a01a3d6b1e94ef71a4969f8ab7cd0d98ec50c3c063ef83e3df9e529b5c0d"
-    },
-    {
-      "path": "files/Mods/More Battlefields/Screens/c1c1ae9cf116bbdeaa72a2f43012a5f4.jpg",
-      "sha256": "ae3291c25260b0a5e2e84fca127b28bd196de0bfbabb83002fc4a38843fe8d83"
-    },
-    {
-      "path": "files/Mods/More Battlefields/Screens/e079102f5063604bab2a79c17774d923.jpg",
-      "sha256": "580bde5ae786acd039fceecb14b739cee436bd920b816cea87272cfe710be9ea"
-    },
-    {
-      "path": "files/Mods/More Battlefields/mod.json",
-      "sha256": "8a822c21be9295d94a8a7556edeb2031e145d05223d895dd915eb402e402de6a"
-    },
-    {
-      "path": "files/Mods/More Battlefields/readme.md",
-      "sha256": "d5f0028da5545285198c653200617398f6dcd6effecb5aff8e73b1f084b7f6ff"
-    },
-    {
-      "path": "files/Mods/More Battlefields/readme.txt",
-      "sha256": "ff9cedabfd08c9c879a7b59e560af91df74dc865f27a7e098394b50f51447d75"
-    },
-    {
-      "path": "files/Mods/More Battlefields/readme_chn.txt",
-      "sha256": "564a676d6189eb5ca7a5e7237f46062166c4ba242e2225294e4c6fa37ab57f3b"
-    },
-    {
-      "path": "files/Mods/More Battlefields/readme_rus.txt",
-      "sha256": "36bc3f664e7781e84663ee401d91630dc7a9f4c7822173b1f18104c065034360"
-    },
-    {
-      "path": "files/Mods/New Upgrade Mod/Data/EmeraldArtifacts.pac",
+      "path": "Mods/New Upgrade Mod/Data/EmeraldArtifacts.pac",
       "sha256": "002a201469d339f1d4bf8c54af51768529f7bd72c921ef272ef2350979a5d640"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/KONGSUNI.pac",
-      "sha256": "fc66e78776e48d943a07b4028d726f4b340d0cad2a3c9dcdef4b46028188c42c",
-      "url": "https://github.com/kongsunii/wog-auto-update/releases/download/v21.04/fc66e78776e4_KONGSUNI.pac"
+      "path": "Mods/New Upgrade Mod/Data/KONGSUNI.pac",
+      "sha256": "fc66e78776e48d943a07b4028d726f4b340d0cad2a3c9dcdef4b46028188c42c"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/Kong text.pac",
+      "path": "Mods/New Upgrade Mod/Data/Kong text.pac",
       "sha256": "34931ce88a67c631ffa4fe76936a97b987f8bdc7e6c459f65d17316ef664e01b"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/artifacts/194.cfg",
+      "path": "Mods/New Upgrade Mod/Data/artifacts/194.cfg",
       "sha256": "71095f2b442a00d6fe891b7d9370c3c253aa2f887a8214d78d2303a34fa717a5"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/artifacts/256.cfg",
+      "path": "Mods/New Upgrade Mod/Data/artifacts/256.cfg",
       "sha256": "d003ccef2df272b5e6c9c0b9d3fe8a77da5cb16d96233bb007f09787b6a46621"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/portraits.zip",
+      "path": "Mods/New Upgrade Mod/Data/portraits.zip",
       "sha256": "241f835d668ee72ccf94874533a90a8107aae0ecf16717e2ba2276e3cf4c1a76"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/s/Artifact244_TerrainPenaltyFix.erm",
-      "sha256": "43a78eb0dc9dd6319de5e51a8ba87b30e37d3a5fd0a6663706592c80a926bb6e"
+      "path": "Mods/New Upgrade Mod/Data/s/Artifact244_TerrainPenaltyFix.erm",
+      "sha256": "49ca8c0bb6d87cc3ab99382f4f5da33aaf352aa9796fcfa5c8350ef79bf0e292"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/s/BattleHexHighlight_integration.erm",
-      "sha256": "7f5c3ef4fc020caf32e2a9581eac6933fc71fd70c4881624cb58b1c753b07093"
+      "path": "Mods/New Upgrade Mod/Data/s/BattleHexHighlight_integration.erm",
+      "sha256": "c3fc3e294b228416258235205babca24add16eb3a0c60f224607f0eecef2c3f1"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/s/HD_7th_Misc_Costume_Patch.erm",
-      "sha256": "7c9301b241d04cc22e0b0f8e64287bf93e10afaf0266bd67dcb8dfbe42fb453b"
+      "path": "Mods/New Upgrade Mod/Data/s/HD_7th_Misc_Costume_Patch.erm",
+      "sha256": "ff6d14bfed11468d702f92362cfc964115de26bfb0e349dbde1824d4782ddabd"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/s/HD_WOG_SmartSplit_XP_Fix_Universal.erm",
-      "sha256": "176309cb33d5c25e1929c8806242339171f1ce56935b1f8dff944dad9d6054b4"
+      "path": "Mods/New Upgrade Mod/Data/s/HD_WOG_SmartSplit_XP_Fix_Universal.erm",
+      "sha256": "7841fb3b8d8358865eb8b0670523a11dfabb411f66b11b8a9f64a9e928d9319b"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/s/Magog.erm",
+      "path": "Mods/New Upgrade Mod/Data/s/Magog.erm",
       "sha256": "b090de8c5845b94a66838bdee5d8b47eb028d54fd6ca6c581ee17547b9db62eb"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/s/TUM_Units.erm",
+      "path": "Mods/New Upgrade Mod/Data/s/TUM_Units.erm",
       "sha256": "58a22cec44fdc54605ef1caac111defd0f83c0d6ce8e3ce3fd01f0a65010e557"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/s/Third Upgrade Mod.erm",
-      "sha256": "61f86e3296329a17dfbb16d94078ca6d8ad3855d246f4d40a641de0bbfa2a66a"
+      "path": "Mods/New Upgrade Mod/Data/s/Third Upgrade Mod.erm",
+      "sha256": "2133a78b4c047262ffd1be370b8fd8243b475be01ef793f30466c36c9eaa91ed"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/Data/s/test.erm",
+      "path": "Mods/New Upgrade Mod/Data/s/test.erm",
       "sha256": "5f8452ceaf26e435f1e154f8189f5d2a4b370e270961f4b7778bca3a3cba3d8f"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/BattleHexHighlight.era",
+      "path": "Mods/New Upgrade Mod/EraPlugins/BattleHexHighlight.era",
       "sha256": "e77b8c2495ba14897aff445c3878fc0accdba9fb6ecaba66bd5415b93e9ed50c"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/Hawaiing_Dialog.era",
+      "path": "Mods/New Upgrade Mod/EraPlugins/Hawaiing_Dialog.era",
       "sha256": "a5c6a8d6ffc093bfe5f163a7bfae3da7fa501d6b6e9748298d96e359a197dfb8"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/Ammo.mop",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/Ammo.mop",
       "sha256": "4a8297e41ccce70c17732902c4d25935f52616f93c92a3f68dcaa6ee818c9cba"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/Block.mop",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/Block.mop",
       "sha256": "055e63bdfd0d9928ebaa2d31fff4d5872327d763644837f45d7db63d48bc3947"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/DefenseBonus.mop",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/DefenseBonus.mop",
       "sha256": "e7fc667e43280d8f86a78ebea4125a59b88a2fe95475a4e4d775ddb8760a75a1"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/Demonology.mop",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/Demonology.mop",
       "sha256": "21257541da2414f5cf8e86bca3f8775fae11660c97655977166301ecadb7b83c"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/FireWall.mop",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/FireWall.mop",
       "sha256": "ad13a208f9518287cd59ed88fe8c70081e3d28e373fa10adcacc178e0ca3ba97"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/ImposedSpells.mop",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/ImposedSpells.mop",
       "sha256": "6f0fdbf618e219be13615598577f6037e234784061e37ca74dec13da2ff37d87"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/Lang",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/Lang",
       "sha256": "e8f84ca8012f78d1470b49e39e8b79d3e9da07bba22e03305b4eff232584acc2"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/MonstersSetup.mop",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/MonstersSetup.mop",
       "sha256": "e3d85d4ba98956c0020a3656b70ec964d75f662c9509abc534ed50678fc696b4"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/eng/Ability.txt",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/eng/Ability.txt",
       "sha256": "10415fccc0934517bdafb5d2c834aa4fc0163fe45e8b835d178b043d822388be"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/eng/Common.txt",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/eng/Common.txt",
       "sha256": "5587c60275859ebc1ffd87ea034fa5985c80acc6f4be4ce6fd887944eb162903"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/eng/Monsters.txt",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/eng/Monsters.txt",
       "sha256": "d7b4e48a6c5b329eda570a0480799568a04ff6f7ecbb3e36faf4246c7df01c36"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/eng/Plural.txt",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/eng/Plural.txt",
       "sha256": "6c87ec04d2bb6872928c6fd237a7ce7341e98c8c026da59f8b74ac46a83b88ad"
     },
     {
-      "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/eng/Spells.txt",
+      "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/eng/Spells.txt",
       "sha256": "f84441db97994b68b21104d47a712101d2359e2dbd77fb9bbe5be41ce0a074bd"
     },
     {
-      "path": "files/Mods/list.txt",
+      "path": "Mods/list.txt",
       "sha256": "96928ffe9c9dd5042ddc128c6f50b567b0e66757c88aada29ce685e3a281c299"
     },
     {
-      "path": "files/binkw32_org.dll",
+      "path": "binkw32_org.dll",
       "sha256": "20f202ff8bb5bd531b08151ea47e6954f9505337982489d16911af0852cd1478"
     },
     {
-      "path": "files/ddraw.dll",
+      "path": "ddraw.dll",
       "sha256": "dcbbded4ff9490e585e35c199f937ad74b8bf573cfd1d92d46b8f06cf30c13d9"
     },
     {
-      "path": "files/h3era HD.exe",
+      "path": "h3era HD.exe",
       "sha256": "5efe8b45a8ddb168bc7f51025b722be0b48fe679b7ce56bdfd4992bb1f9da8b0"
     },
     {
-      "path": "files/h3rt.exe",
+      "path": "h3rt.exe",
       "sha256": "eb9fb6677b8cb5af5423a974335f2f211333504d42ff7f0b90a98bfe2cbbcf4d"
-    },
-    {
-      "path": "files/h3rt.log",
-      "sha256": "06a29d3e25a72a41fddc3ba897011e0f0988268add98f70901fc3d8ec19ac5fe"
-    },
-    {
-      "path": "files/test.txt",
-      "sha256": "46ed7a2e8aff942ddaa08106f4c05f4399ceb80009d254dd731dd4b1db96e597"
     }
   ]
 }
