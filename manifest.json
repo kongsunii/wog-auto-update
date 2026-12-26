@@ -3,11 +3,11 @@
   "files": [
     {
       "path": ".git/COMMIT_EDITMSG",
-      "sha256": "335083b61bd1aa77ab84bdef058bea583c74c95c313bc3c81cd5d743935ea07f"
+      "sha256": "7722e36a86a3a3c4f6e30e5f7a6d19a63e8f7520a49654c304f7bdbf53206809"
     },
     {
       "path": ".git/FETCH_HEAD",
-      "sha256": "7d174ce8b75a6cce7c78f72d01a237429722e4477f70730448935de03b9c7e62"
+      "sha256": "4d31d2f8ddd5a859ef8b566e011c492a8c1e2fa2c91474f8c5c2a503c1310e4b"
     },
     {
       "path": ".git/HEAD",
@@ -79,7 +79,7 @@
     },
     {
       "path": ".git/index",
-      "sha256": "a9a036494cb1cbf5d2c01568a0d562a90174ca50141c06cf5b2aeb91662ef0bf"
+      "sha256": "8bdf185b47757c996e726b8528fc300ee597800a2f7e3ee3c2d6a9c7a13ca762"
     },
     {
       "path": ".git/info/exclude",
@@ -87,19 +87,19 @@
     },
     {
       "path": ".git/logs/HEAD",
-      "sha256": "5ddc0468d56cd78987e8ae266c3c4dd7fd3bbb0e8cc58e482f90d917ad46a9ea"
+      "sha256": "bd0a05766b990cc6dc42c6b8aeed63380430879de09e6699487947b347ff34f5"
     },
     {
       "path": ".git/logs/refs/heads/main",
-      "sha256": "5ddc0468d56cd78987e8ae266c3c4dd7fd3bbb0e8cc58e482f90d917ad46a9ea"
+      "sha256": "bd0a05766b990cc6dc42c6b8aeed63380430879de09e6699487947b347ff34f5"
     },
     {
       "path": ".git/logs/refs/remotes/origin/HEAD",
-      "sha256": "eccfb231f6afbb9fff8d8779ebebc16ca34a5f7d313123ec23e97ec0b60fc6c4"
+      "sha256": "9ec48dd325bf5854202ed600ce8f5d7d79b1c9b526c924168501cc17e616f611"
     },
     {
       "path": ".git/logs/refs/remotes/origin/main",
-      "sha256": "baaae971faa22ee7992defadfbe1db2b750ab01afd36251ba31b4df006073c56"
+      "sha256": "235541b10a8104ace01cfbd3edaad91281dbb2436649e8a404b6ff5b752620fe"
     },
     {
       "path": ".git/objects/04/6e0d2219242d0ef60372744e90b38bafc91ab1",
@@ -110,12 +110,20 @@
       "sha256": "33cf64693272563140f469799c383b1faa06694876138592c7e35f885b6b39ad"
     },
     {
+      "path": ".git/objects/21/6d3afa3cabacc84faf336167260b19b14394ee",
+      "sha256": "aa6844e0745b8e8da9e4a0e5f2a6a39a6522203aac1e01b48dfae793acccdf07"
+    },
+    {
       "path": ".git/objects/3c/52c4a4ae699bbbe468d3c03aed955ed6802b5b",
       "sha256": "a18b28a11577d0897697b3172cc406b506877cd7b2bcd7935b2cf2c3b3700015"
     },
     {
       "path": ".git/objects/41/dab4a4920f256711a0057a7a4149fce48266cb",
       "sha256": "7ae7a6efbcce71c95ac8a64d60627772bb7a30499188635b2b1852f8b2927c77"
+    },
+    {
+      "path": ".git/objects/55/70cc6cb4b2e67ff0b6b1eda1c963908c5a67fb",
+      "sha256": "9c853b9a9dea3f55c711e502419fa88e08d7be577c3398366aa9dd4878950801"
     },
     {
       "path": ".git/objects/6a/bf2070b2504fecb0232e1fe772c4ceecc84b49",
@@ -146,6 +154,10 @@
       "sha256": "eab9d6b7ccd00889c451a5b5a051238db8de9c465bddf7761aa609e405de75e0"
     },
     {
+      "path": ".git/objects/f0/17386461a74a04ebb25af75ac67d1a1a93d164",
+      "sha256": "cbc6e9bd0361466324b4badadb13ef6222a533fda5a47552b239725af7d227ab"
+    },
+    {
       "path": ".git/objects/f3/fdc202a722f555e4b0f6d6282d70ba39078b04",
       "sha256": "9a1fbb8794af33990f908d96b7dd95842a293a03ea506bfa772960825ace937b"
     },
@@ -171,7 +183,7 @@
     },
     {
       "path": ".git/refs/heads/main",
-      "sha256": "0bad9739deea6bb07e7cd71556530f1ba35649b1caaacb27e767823d7070a6e4"
+      "sha256": "add5f13fcf095236d41c576da42577f47a94ebe3a080b831de77ecdcbea158d8"
     },
     {
       "path": ".git/refs/remotes/origin/HEAD",
@@ -179,7 +191,7 @@
     },
     {
       "path": ".git/refs/remotes/origin/main",
-      "sha256": "0bad9739deea6bb07e7cd71556530f1ba35649b1caaacb27e767823d7070a6e4"
+      "sha256": "add5f13fcf095236d41c576da42577f47a94ebe3a080b831de77ecdcbea158d8"
     },
     {
       "path": "README.md",
@@ -323,7 +335,7 @@
     },
     {
       "path": "files/Mods/New Upgrade Mod/EraPlugins/Hawaiing_Dialog.era",
-      "sha256": "69266cd4eb3031dd1d1d682bff21c8df593fbf504ffe6c388ba3704264a54405"
+      "sha256": "a5c6a8d6ffc093bfe5f163a7bfae3da7fa501d6b6e9748298d96e359a197dfb8"
     },
     {
       "path": "files/Mods/New Upgrade Mod/EraPlugins/MCrEdit/Ammo.mop",
