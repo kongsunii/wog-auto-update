@@ -1,0 +1,28 @@
+name: manifest 자동 생성
+on:
+  push:
+    branches: [main]
+    paths: ['files/**', 'manifest-ignore.txt', 'tools/make_manifest.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: manifest
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: manifest.json 생성
+        env:
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+        run: python3 tools/make_manifest.py
+      - name: 바뀌었으면 커밋
+        run: |
+          git diff --quiet -- manifest.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "manifest 자동 갱신" -- manifest.json
+          git push

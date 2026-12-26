@@ -3,11 +3,11 @@
   "files": [
     {
       "path": ".git/COMMIT_EDITMSG",
-      "sha256": "7722e36a86a3a3c4f6e30e5f7a6d19a63e8f7520a49654c304f7bdbf53206809"
+      "sha256": "d9cd8155764c3543f10fad8a480d743137466f8d55213c8eaefcd12f06d43a80"
     },
     {
       "path": ".git/FETCH_HEAD",
-      "sha256": "4d31d2f8ddd5a859ef8b566e011c492a8c1e2fa2c91474f8c5c2a503c1310e4b"
+      "sha256": "779d16cd6470358cbacb699bbf09f70f027f9a4242604ceeaea6551c6b0cba4c"
     },
     {
       "path": ".git/HEAD",
@@ -79,7 +79,7 @@
     },
     {
       "path": ".git/index",
-      "sha256": "8bdf185b47757c996e726b8528fc300ee597800a2f7e3ee3c2d6a9c7a13ca762"
+      "sha256": "f17e1f2a5bb626355d378e45447bbadf08fb74bc2ce4561ddcdf7dbccd4763db"
     },
     {
       "path": ".git/info/exclude",
@@ -87,19 +87,19 @@
     },
     {
       "path": ".git/logs/HEAD",
-      "sha256": "bd0a05766b990cc6dc42c6b8aeed63380430879de09e6699487947b347ff34f5"
+      "sha256": "e2d750964486f0678053f7ebf3ed575d5aea098508d77eed40ef11ceb9ce4de0"
     },
     {
       "path": ".git/logs/refs/heads/main",
-      "sha256": "bd0a05766b990cc6dc42c6b8aeed63380430879de09e6699487947b347ff34f5"
+      "sha256": "e2d750964486f0678053f7ebf3ed575d5aea098508d77eed40ef11ceb9ce4de0"
     },
     {
       "path": ".git/logs/refs/remotes/origin/HEAD",
-      "sha256": "9ec48dd325bf5854202ed600ce8f5d7d79b1c9b526c924168501cc17e616f611"
+      "sha256": "b63b15849918ecc76c43a601a961c89fe58e146df4a04373193f299bcadfc297"
     },
     {
       "path": ".git/logs/refs/remotes/origin/main",
-      "sha256": "235541b10a8104ace01cfbd3edaad91281dbb2436649e8a404b6ff5b752620fe"
+      "sha256": "0528284e9267fc5a17b0cf302595400d3407b2e5f046f4e2b0da4341a81de7c1"
     },
     {
       "path": ".git/objects/04/6e0d2219242d0ef60372744e90b38bafc91ab1",
@@ -110,20 +110,44 @@
       "sha256": "33cf64693272563140f469799c383b1faa06694876138592c7e35f885b6b39ad"
     },
     {
+      "path": ".git/objects/16/38388c9c19484adf058d67a432459bb0931f56",
+      "sha256": "934ae5918e1cb92752ce6c3068f8944b1988c5c144b5edda8669bccb97ea3a59"
+    },
+    {
       "path": ".git/objects/21/6d3afa3cabacc84faf336167260b19b14394ee",
       "sha256": "aa6844e0745b8e8da9e4a0e5f2a6a39a6522203aac1e01b48dfae793acccdf07"
+    },
+    {
+      "path": ".git/objects/21/e03c3b40e0572e4db1c10c8487a364bde88053",
+      "sha256": "b4dbb27a2538aa386de26a612e5d12869758862d9ed294306ca7c5454561fa8c"
     },
     {
       "path": ".git/objects/3c/52c4a4ae699bbbe468d3c03aed955ed6802b5b",
       "sha256": "a18b28a11577d0897697b3172cc406b506877cd7b2bcd7935b2cf2c3b3700015"
     },
     {
+      "path": ".git/objects/41/800e82f402629647ef7c61fa4a08d47bd45a5b",
+      "sha256": "e7beb8799513410208b1b9ab85b689c7e762957ee77b18b8835d4727410fb8db"
+    },
+    {
       "path": ".git/objects/41/dab4a4920f256711a0057a7a4149fce48266cb",
       "sha256": "7ae7a6efbcce71c95ac8a64d60627772bb7a30499188635b2b1852f8b2927c77"
     },
     {
+      "path": ".git/objects/4b/7fb26992ada355fddd5b0c6ba9506c1516a663",
+      "sha256": "caefc97a531920c93359d8687ff5126c9fdb90912a9c783d5cb49ed9fb44805b"
+    },
+    {
       "path": ".git/objects/55/70cc6cb4b2e67ff0b6b1eda1c963908c5a67fb",
       "sha256": "9c853b9a9dea3f55c711e502419fa88e08d7be577c3398366aa9dd4878950801"
+    },
+    {
+      "path": ".git/objects/5c/76a0660782518f934abcac3ad6b89d6617ed79",
+      "sha256": "1a39f4f0bfdf5046789902f9822da7ad8d5f19f64f4b83a807b52dbcab1edaab"
+    },
+    {
+      "path": ".git/objects/5d/760f815b0ca4f8feff155b9ffb0a077c42cce3",
+      "sha256": "d2f1037011c150d3faaa59e83eb8bbd31db837a94c232e72cbcf50f332efffe7"
     },
     {
       "path": ".git/objects/6a/bf2070b2504fecb0232e1fe772c4ceecc84b49",
@@ -132,6 +156,14 @@
     {
       "path": ".git/objects/6d/9349f5460c378388fb158ec23371ed54e5d528",
       "sha256": "e3fa29c0228fbe109ab4f2dec197b14d93ea21b884c29896f6472b330280958f"
+    },
+    {
+      "path": ".git/objects/96/9107de51f51652b58895301f470d03933e56bf",
+      "sha256": "bcf947e02e8f71ae04f121c22dc1507f713af30f15eeb34f2bd88797f2f86869"
+    },
+    {
+      "path": ".git/objects/a9/30b96d22414108920cfccf77f93d34501b60c4",
+      "sha256": "db986eecf9784bb810a74074573f9ab631207605d2dca8f28a7a06f81cdeac5b"
     },
     {
       "path": ".git/objects/b5/45b8ca71643283b0f35097d19f8d8fe511876a",
@@ -183,7 +215,7 @@
     },
     {
       "path": ".git/refs/heads/main",
-      "sha256": "add5f13fcf095236d41c576da42577f47a94ebe3a080b831de77ecdcbea158d8"
+      "sha256": "ba82a385ef3995cfea135300b41a23767e67b1712f94e08744652cbce7192c5c"
     },
     {
       "path": ".git/refs/remotes/origin/HEAD",
@@ -191,7 +223,7 @@
     },
     {
       "path": ".git/refs/remotes/origin/main",
-      "sha256": "add5f13fcf095236d41c576da42577f47a94ebe3a080b831de77ecdcbea158d8"
+      "sha256": "ba82a385ef3995cfea135300b41a23767e67b1712f94e08744652cbce7192c5c"
     },
     {
       "path": "README.md",
@@ -280,6 +312,11 @@
     {
       "path": "files/Mods/New Upgrade Mod/Data/EmeraldArtifacts.pac",
       "sha256": "002a201469d339f1d4bf8c54af51768529f7bd72c921ef272ef2350979a5d640"
+    },
+    {
+      "path": "files/Mods/New Upgrade Mod/Data/KONGSUNI.pac",
+      "sha256": "fc66e78776e48d943a07b4028d726f4b340d0cad2a3c9dcdef4b46028188c42c",
+      "url": "https://github.com/kongsunii/wog-auto-update/releases/download/v21.04/fc66e78776e4_KONGSUNI.pac"
     },
     {
       "path": "files/Mods/New Upgrade Mod/Data/Kong text.pac",
