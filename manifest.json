@@ -1,5 +1,5 @@
 {
-  "version": "21.04",
+  "version": "21.05",
   "files": [
     {
       "path": "BINKW32.DLL",
@@ -171,7 +171,7 @@
     },
     {
       "path": "ddraw.dll",
-      "sha256": "dcbbded4ff9490e585e35c199f937ad74b8bf573cfd1d92d46b8f06cf30c13d9"
+      "sha256": "2126bde230766305dbd076c8d282092ba3cb0d8055b7f3bed37a37521af4f91f"
     },
     {
       "path": "h3era HD.exe",
