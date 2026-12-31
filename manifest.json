@@ -38,6 +38,10 @@
       "sha256": "d7f4d741e3ebbbf84015f0736e545d7bf79ed0cb072f2134290f0dd159a647d6"
     },
     {
+      "path": "Mods/Hit Landing Effects/EraPlugins/Hit Landing Effects.era",
+      "sha256": "d7da4a2987f81331d97e3ad3e404f1bf6e309dcaf586eaeaf024ccf66210d9f0"
+    },
+    {
       "path": "Mods/New Upgrade Mod/Data/EmeraldArtifacts.pac",
       "sha256": "002a201469d339f1d4bf8c54af51768529f7bd72c921ef272ef2350979a5d640"
     },
