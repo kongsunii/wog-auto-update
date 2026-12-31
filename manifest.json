@@ -1,5 +1,5 @@
 {
-  "version": "21.04",
+  "version": "21.05",
   "files": [
     {
       "path": "BINKW32.DLL",
@@ -7,7 +7,7 @@
     },
     {
       "path": "Credit.txt",
-      "sha256": "399fb06e57760979d8c632cff96316bfaf39890c7ceb968d609ab8866e07e53e"
+      "sha256": "d1d9b13559ff65bd2559049efc526b0ca3127e3ef0dda460aebeaac53e950e36"
     },
     {
       "path": "Mods/Advanced Classes Mod/Data/Advanced Class Mod.pac",
@@ -98,8 +98,12 @@
       "sha256": "e77b8c2495ba14897aff445c3878fc0accdba9fb6ecaba66bd5415b93e9ed50c"
     },
     {
+      "path": "Mods/New Upgrade Mod/EraPlugins/BattleOriginalCount.era",
+      "sha256": "d18e442b15eaf20d6647f15ed8840df0d4939f6e704403de37d2afcffe92aa80"
+    },
+    {
       "path": "Mods/New Upgrade Mod/EraPlugins/Hawaiing_Dialog.era",
-      "sha256": "a5c6a8d6ffc093bfe5f163a7bfae3da7fa501d6b6e9748298d96e359a197dfb8"
+      "sha256": "e6aa179ffdeea12c41613e3e86bfb7b6173df6782ad264166e612a03d1d82c61"
     },
     {
       "path": "Mods/New Upgrade Mod/EraPlugins/MCrEdit/Ammo.mop",
@@ -171,7 +175,7 @@
     },
     {
       "path": "ddraw.dll",
-      "sha256": "bfd624a5f4431f2c3527e3fdeb79567ca03c20a26c2943e2ff70e5cfe2afd934"
+      "sha256": "dddeb217bdcaf0f58959002cfd1d0240468453e63188b1defebe02194fc16cdd"
     },
     {
       "path": "h3era HD.exe",
